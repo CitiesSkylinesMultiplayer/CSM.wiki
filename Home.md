@@ -21,4 +21,33 @@ You can manually setup the mod by performing the following
 ## Client-Server Model
 This mod uses the client-server model. A user will setup their game as a server and transmit information like currency, roads, needs etc. to all connected clients. Clients will connect to the server and retrieve currency, roads, needs etc. from the server, updating the client UI. 
 
-This is all done by running a UDP server alongside Cities Skylines. This UDP server will interact with the extension methods in the ICities DLL. The following extension methods that I have found useful are below:
+This is all done by running a UDP server alongside Cities Skylines. This UDP server will interact with the extension methods in the ICities DLL. It is important that we extend and override the base methods for these extensions (as we override some values).
+
+## `ICities.dll` Extensions
+Here is a list of extensions that can be used in the ICities.dll (not much documentation elsewhere).
+
+### DemandExtensionBase
+This extension will allow us to synchronize demand across all connected clients. More research is required, but from what I understand, we need to override the `OnCalculate*Demmand` methods to grab the calculated demand from the server. On the server we will access the demand manager to get the current demand. The `OnUpdateDemand` method will also be used for server-client syncing.
+
+|Method|Return|
+|--|--|
+|`OnCalculateResidentialDemand(int originalDemand)`|`originalDemand`|
+|`OnCalculateCommercialDemand(int originalDemand)`|`originalDemand`|
+|`OnCalculateWorkplaceDemand(int originalDemand)`|`originalDemand`|
+|`OnUpdateDemand(int lastDemand, int nextDemand, int targetDemand)`|`nextDemand`|
+
+### EconomyExtensionBase
+Currently looking at implementing `OnUpdateMoneyAmount` to sync money between clients. Some basic testing showed that this was only updating the UI? Need to look further into it.
+
+|Method|Return|
+|--|--|
+|`OnAddResource(EconomyResource resource, int amount, Service service, SubService subService, Level level)`|`amount`|
+|`OnFetchResource(EconomyResource resource, int amount, Service service, SubService subService, Level level)`|`amount`|
+|`OnPeekResource(EconomyResource resource, int amount)`|`amount`|
+|`OnGetConstructionCost(int originalConstructionCost, Service service, SubService subService, Level level)`|`amount`|
+|`OnGetMaintenanceCost(int originalMaintenanceCost, Service service, SubService subService, Level level)`|`amount`|
+|`OnGetRelocationCost(int constructionCost, int relocationCost, Service service, SubService subService, Level level)`|`amount`|
+|`OnGetRefundAmount(int constructionCost, int refundAmount, Service service, SubService subService, Level level)`|`amount`|
+|`OnUpdateMoneyAmount(long internalMoneyAmount)`|`internalMoneyAmount`|
+
+
