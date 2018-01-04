@@ -5,18 +5,20 @@ Project Tango (name to change later) is an experimental Cities Skylines multipla
 I'm currently developing this in my free-free time (most of my time being spent studying/working and developing [SoundByte](https://soundbytemedia.com)) so I'd love help! The following information aims to help understand how this mod works and will work in the future, how to set it up, how to use it and how to help develop it.
 
 ## Installation
-Setting up the mod is very easy. You will need to have Visual Studio 2017 installed (free version works), have not tested on older versions. Simply build the project, this will build the required files, and move these files into your Cities Skylines mod directory. (This is done using Build Events, right click the project -> `Properties`-> `Build Events` -> `Post-build event command line`).
+Setting up the mod is very easy. You will need to have Visual Studio 2017 installed (free version works), have not tested on older versions. 
 
-You can manually setup the mod by performing the following
-1. Build the project.
-2. Create a new folder in your cities skylines mod directory (`%LOCALAPPDATA%\Colossal Order\Cities_Skylines\Addons\Mods`) called `Tango`.
-3. Copy the `Tango.dll` file into this folder.
-4. Copy `Lidgren.Network.dll` from the `Assemblies` folder into the newly created `Tango` folder.
-5. Run cities skylines and enable the mod.
+1. Create a new folder in your cities skylines mod directory (`%LOCALAPPDATA%\Colossal Order\Cities_Skylines\Addons\Mods`) called `Tango`.
+2. Change your project config to Release and Any CPU.
+3. Right-click the `Tango` Project and select build. Building the project should automatically copy the required files to the newly created `Tango` folder in AppData.
+4. If the build did not automatically copy the required files, copy `Tango.dll` from `bin\Release` into this new folder.
+5. Copy `Lidgren.Network.dll` from the `Assemblies` folder into the `Tango` folder.
+6. Run cities skylines and enable the mod.
 
 ## Usage
 1. Create a new game / open an existing game.
 2. Click the `Show Multiplayer Menu` button in the top-left of your screen.
+3. To host a game click on `Host Game`.
+4. To join a game click on `Join Game` and enter the required information.
 
 ## Client-Server Model
 This mod uses the client-server model. A user will setup their game as a server and transmit information like currency, roads, needs etc. to all connected clients. Clients will connect to the server and retrieve currency, roads, needs etc. from the server, updating the client UI. 
