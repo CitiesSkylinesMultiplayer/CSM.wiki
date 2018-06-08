@@ -1,6 +1,6 @@
 # Project Tango
 ## Introduction
-Project Tango (name to change later) is an experimental Cities Skylines multiplayer mod based on [Gurkenplayer](https://github.com/Gurkenschreck/Gurkenplayer). The mod will provide an experience where everything is synced between players (using the client-server model). Players will share money, costs, roads, resources etc. In the future it would be nice to add the ability to players to control individual cities, but this is a **HUGE** if.
+Project Tango (name to change later) is an experimental Cities Skylines multiplayer mod. The mod will provide an experience where everything is synced between players (using the client-server model). Players will share money, costs, roads, resources etc. In the future it would be nice to add the ability to players to control individual cities, but this is a **HUGE** if.
 
 I'm currently developing this in my free-free time (most of my time being spent studying/working and developing [SoundByte](https://soundbytemedia.com)) so I'd love help! The following information aims to help understand how this mod works and will work in the future, how to set it up, how to use it and how to help develop it.
 
