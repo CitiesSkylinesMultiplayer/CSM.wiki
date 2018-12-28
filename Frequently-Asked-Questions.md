@@ -8,8 +8,8 @@ You can directly install it from the [Steam Workshop](https://steamcommunity.com
 ## How to use this mod?
 1. Install and enable the mod
 2. All players need the exact same savegame before starting
-  2a. When starting a new game, all players can create a New Game through the main menu (selecting the same map!)
-  2b. When loading a game, the player with the savegame has to share the savegame file with the other players
+    1. When starting a new game, all players can create a New Game through the main menu (selecting the same map!)
+    2. When loading a game, the player with the savegame has to share the savegame file with the other players
 3. Click the `Show Multiplayer Menu` button in the top-left of your screen
 4. To host a game click on `Host Game`
 5. To join a game click on `Join Game` and enter the required information
