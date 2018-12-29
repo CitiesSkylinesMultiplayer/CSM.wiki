@@ -38,3 +38,6 @@ The CSM mod writes it's log data to `<Cities Install Dir>/multiplayer-logs/log-c
 
 ## Where can I get more help?
 You can join our Discord Server: [https://discord.gg/RjACPhd](https://discord.gg/RjACPhd)
+
+## is it possible to donate to the project?
+Yes it is, you can donate at: https://www.patreon.com/CSM_MultiplayerMod
