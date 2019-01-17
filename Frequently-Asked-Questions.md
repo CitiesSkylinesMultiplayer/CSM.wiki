@@ -24,6 +24,21 @@ No, only the host needs to open a port.
 ## Which game features are currently synced?
 The mod is currently under heavy development, so we just support some basic features like money, buildings, roads, zones, areas, water and electricity networks. We will provide a more up-to-date list soon.
 
+### Synced Items
+- Play/pause status.
+- Game speed.
+- Money.
+- Building created.
+- Building removed.
+- Building relocated.
+- Demand.
+- Tax (Sync but be aware that it does not show on the UI).
+- Budget (Sync but be aware that it does not show on the UI).
+- Road creation and deletion.
+- Powerline creation and deletion.
+- Water pipe creation and deletion.
+- Zones.
+
 ## Are mods supported?
 We can't guarantee support for any mods, but mods that only modify buildings or similar things should be supported as long as all players have the exact same mods installed and activated.
 
