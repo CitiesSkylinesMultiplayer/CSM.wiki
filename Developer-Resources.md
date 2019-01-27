@@ -7,11 +7,6 @@ This script will automatically pull in the required files (after specifying a fo
 4. When you run this script, it will ask you for your steam folder. This is just the root folder of steam, e.g 'C:\Program Files\Steam\' 
 5. Run Cities: Skylines and enable the mod. The mod can also be built and installed when the game is running (in most cases).
 
-### Command IDs
-
-You can find a list of the used command ids in the `src/Commands/CommandIds.cs` file. Whenever a new command is created, please make sure you use an ID that does not already exist (and update the file).
-
-Whenever a new command is created, pl please update this table. You can also use this table to see which Ids are available. Max ID is 255.
 
 ### Creating a Command
 1. Create a new class under the `CSM.Commands` namespace (`src/Commands/Data` folder) with a suffux of `Command` (see other commands as an example).
@@ -21,9 +16,7 @@ Whenever a new command is created, pl please update this table. You can also use
 5. Make sure you document your getters/setters and class.
 6. Create a new class under the `CSM.Commands.Handler` namespace (`src/Commands/Handler` folder) with a suffix of `Handler` (see other handlers as an example).
 7. Adjust this class to extend `CommandHandler<COMMAND>` where COMMAND is your newly created command.
-8. Override the ID setter, set it to a new ID that's not being used (see `src/Commands/CommandIds.cs`). Please create a new constant in this file.
-9. Update the table above reflecting your new command, command handler and id.
-10. Override other methods and implement logic.
+8. Override other methods and implement logic.
 
 
 ### Client-Server Model
