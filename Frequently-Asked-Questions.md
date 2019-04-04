@@ -21,8 +21,18 @@ If this fails, the host will have to manually port-forward the UDP port that was
 ## Do others than the host also have to forward/open a port?
 No, only the host needs to open a port.
 
+## What's the IP address I need to connect to?
+The host can look up the local (when you're playing over LAN) or external (when playing over the internet) IP address in the Host Game menu. The clients need to enter this address to connect.
+If you're playing over a tunneling service like for example Hamachi you need to use the IP address that is provided there.
+
+## I can't connect, the window shows "Not working"
+You need to use the menu on the top left when you are in the game. See above under "How to use this mod"
+
+## How many players are supported?
+There's currently no limit. But there could be more bugs when more than 2 players play together.
+
 ## Which game features are currently synced?
-The mod is currently under heavy development, so we just support some basic features like money, buildings, roads, zones, areas, water and electricity networks. We will provide a more up-to-date list soon.
+The mod is currently under heavy development, so we just support some basic features like money, buildings, roads, zones, areas, water and electricity networks. List:
 
 ### Synced Items
 - Play/pause status.
@@ -56,11 +66,3 @@ You can join our Discord Server: [https://discord.gg/RjACPhd](https://discord.gg
 
 ## Is it possible to donate to the project?
 Yes it is, you can donate at: https://www.patreon.com/CSM_MultiplayerMod
-
-## Server & Client Information (to sort later)
-
-* The default port used the the server and client is `4230`. You may need this to port forward your router.
-* You may have to allow Cities: Skylines under your local firewall.
-* You can find the Local (LAN) & External IP of your computer in the Host Game menu.
-* If you're playing over LAN (in the same house for example), run `ipconfig` on the computer that will be hosting the server to find the local IP address. This is the address that you will want to use when connecting a client.
-* If you're playing over the Internet, you may need to port forward your router to expose the server to the internet (this is usually port `4230`). Once port forwarded, Google "What's my IP" on the server computer to find the IP address for the client to connect to.
