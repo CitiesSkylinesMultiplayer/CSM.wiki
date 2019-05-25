@@ -2,6 +2,9 @@
 These are the release notes for the steam mod.
 
 ## Latest (GitHub)
+_Nothing yet_
+
+## 1905.6
 - Automatically fill username when using Steam
 - Chat system overhaul (Can now be dragged and resized, supports longer messages and should be more stable in general)
 - Add build support for Linux and OSX
