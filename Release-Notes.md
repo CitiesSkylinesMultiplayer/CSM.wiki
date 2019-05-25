@@ -1,4 +1,3 @@
-# Release Notes
 These are the release notes for the steam mod.
 
 ## Latest (GitHub)
