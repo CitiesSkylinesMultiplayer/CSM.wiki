@@ -7,6 +7,11 @@ This script will automatically pull in the required files (after specifying a fo
 4. When you run this script, it will ask you for your steam folder. This is just the root folder of steam, e.g 'C:\Program Files\Steam\' 
 5. Run Cities: Skylines and enable the mod. The mod can also be built and installed when the game is running (in most cases).
 
+## Contributing 
+
+If you have access to the main project, create a new branch for your feature, work on it and then create a pull request when complete (or a draft pull request if still in development). Before a pull request can be merged, it must be approved, builds must run and it must be based off the latest code change to avoid conflicts).
+
+If you don't have access to the main project, fork this project, make your changes and then create a pull request like above.  
 
 ### Creating a Command
 1. Create a new class under the `CSM.Commands` namespace (`src/Commands/Data` folder) with a suffux of `Command` (see other commands as an example).
