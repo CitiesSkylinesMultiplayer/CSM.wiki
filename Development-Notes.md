@@ -131,3 +131,69 @@ PauseMenu.SaveGame() ->
 SavePanel.
 ```
 Actually `GetLatestSavedGame()` may actually work, gotta figure out a way to force the game to save first.
+
+# Notes from root#0042
+As discussed in discord, here's the way to load a savegame (from filepath).
+I'll separate them into a few key-points I found out while creating this.
+
+### Path from existing savegames
+On exising savegames (=assets) the location should be stored in one of those variables:
+```
+var sourcePath = asset.pathOnDisk;
+if (string.IsNullOrEmpty(sourcePath))
+       sourcePath = asset.package.packagePath;
+```
+That way you could copy existing single player games for multiplayer. I would rather not "just use" the SP save as it is.
+This is necessary because of cloud saves I think. Not sure tho. 
+
+### Loading game from path
+There are 3 steps that need to be done to load a savegame from a filepath:
+1. Create a package from the path
+2. Create SaveGameMetaData
+3. Create SimulationMetaData
+
+Now with these 3 things its then possible to call the LoadLevel method to load the level. Probably this has to be called in the right thread. I created this 4 months ago so I'm not sure about that anymore. Anyways. Here is the way that worked for me:
+```
+// Ensure that the LoadingManager is ready. Don't know if thats really necessary but doesn't hurt either.
+Singleton<LoadingManager>.Ensure();
+
+// saveName should be the path to the file (full qualified, including save file extension)
+var package = GetSaveGameFromPath(saveName);
+var savegameMetaData = GetMetaDataFromPackage(package);
+
+_logger.Trace($"CityName: {savegameMetaData.cityName}");
+_logger.Trace($"Timestamp: {savegameMetaData.timeStamp}");
+
+var metaData = new SimulationMetaData()
+{
+	m_CityName = savegameMetaData.cityName,
+	m_updateMode = SimulationManager.UpdateMode.LoadGame,
+	m_environment = UIView.GetAView().panelsLibrary.Get<LoadPanel>("LoadPanel").m_forceEnvironment
+};
+
+Singleton<LoadingManager>.instance.LoadLevel(savegameMetaData.assetRef, "Game", "InGame", metaData, false);
+```
+
+### Helper methods
+```
+private Package GetSaveGameFromPath(string path)
+{
+	if (!File.Exists(path))
+		throw new FileNotFoundException(path);
+
+	var package = new Package(Path.GetFileNameWithoutExtension(path), path);
+
+	return package;
+}
+
+private SaveGameMetaData GetMetaDataFromPackage(Package package)
+{
+	if (package == null)
+		throw new ArgumentNullException(nameof(package));
+
+	var asset = package.Find(package.packageMainAsset);
+	var metaData = asset.Instantiate<SaveGameMetaData>();
+
+	return metaData;
+}
+```
