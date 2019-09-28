@@ -3,7 +3,10 @@ This mod uses the client-server model.
 You can build a single city in Coop together with your friends.
 
 ## How to download this mod?
-You can directly install it from the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291). If you want to download a newer build than what's uploaded on Steam, please read the instructions in the [README file](https://github.com/DominicMaas/Tango/blob/master/README.md#download--install).
+You can directly install it from the Steam Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291. If you want to download a newer build than what's uploaded on Steam, see the next question:
+
+## How to install without using the Steam Workshop (e.g. Origin)?
+Please follow the instructions in the README file under Download & Install: https://github.com/DominicMaas/Tango/blob/master/README.md#download--install.
 
 ## How to use this mod?
 1. Install and enable the mod
