@@ -38,25 +38,24 @@ There's currently no limit. But there could be more bugs when more than 2 player
 The mod is currently under heavy development, so we just support some basic features like money, buildings, roads, zones, areas, water and electricity networks. List:
 
 ### Synced Items
-- Play/pause status.
+- Roads (including settings).
+- Buildings (including settings).
+- Transport lines (including settings).
+- Play/pause state.
 - Game speed.
-- Money.
-- Building created.
-- Building removed.
-- Building relocated.
+- Money (still buggy).
 - Demand.
 - Tax (Sync but be aware that it does not show on the UI).
 - Budget (Sync but be aware that it does not show on the UI).
-- Road creation and deletion.
-- Powerline creation and deletion.
-- Water pipe creation and deletion.
+- Powerlines.
+- Water pipes.
 - Zones.
 
 ## Are mods supported?
 We can't guarantee support for any mods, but mods that only modify buildings or similar things should be supported as long as all players have the exact same mods installed and activated.
 
 ## Are DLCs supported?
-DLCs should work if all players have the exact same DLCs installed and activated.
+DLCs could work if all players have the exact same DLCs installed and activated, but we don't support them explicitly at the moment.
 
 ## Why do I have to send the savegame manually?
 We decided that syncing everything on join would be too difficult to implement, so we always want to start the synchronization at the same point for all players. Our plan is to automate the sending of the savegame to make it easier to use.
