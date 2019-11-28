@@ -1,7 +1,12 @@
 These are the release notes for the steam mod.
 
-## Latest (GitHub)
-_Nothing yet_
+## Latest development version (GitHub)
+- Sync public transport lines including all settings
+- Sync road priority settings, stop signs and traffic lights
+- Sync most of the building settings
+- Sync names of most of the game objects
+- Prevent connecting if players have different DLCs
+- Numerous internal improvements (e.g. fixed the road pillar and water pipe bugs)
 
 ## 1905.6
 - Automatically fill username when using Steam
