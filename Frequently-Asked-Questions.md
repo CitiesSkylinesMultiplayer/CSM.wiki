@@ -9,13 +9,20 @@ You can directly install it from the Steam Workshop: https://steamcommunity.com/
 Please follow the instructions in the README file under Download & Install: https://github.com/DominicMaas/Tango/blob/master/README.md#download--install.
 
 ## How to use this mod?
-1. Install and enable the mod
-2. All players need the exact same savegame before starting
-    1. When starting a new game, all players can create a New Game through the main menu (selecting the same map!)
-    2. When loading a game, the player with the savegame has to share the savegame file with the other players
-3. Click the `Show Multiplayer Menu` button in the top-left of your screen
-4. To host a game click on `Host Game`
-5. To join a game click on `Join Game` and enter the required information
+Install and enable the mod and then:
+
+### Server
+
+1. Create a new game or open an existing game (if using an existing game, make a backup!)
+2. Click the `Multiplayer` button on the top-left of your screen.
+3. Click `Host Game`.
+4. Update any of the fields to your liking, click `Create Server`.
+
+### Client
+
+1. Click `Join Game` on the main menu.
+2. Enter the server and your information.
+3. Click `Connect to Server` and wait up to 60 seconds.
 
 ## Do I have to forward/open a port?
 The game tries to open the required port automatically through UPnP.
@@ -27,9 +34,6 @@ No, only the host needs to open a port.
 ## What's the IP address I need to connect to?
 The host can look up the local (when you're playing over LAN) or external (when playing over the internet) IP address in the Host Game menu. The clients need to enter this address to connect.
 If you're playing over a tunneling service like for example Hamachi you need to use the IP address that is provided there.
-
-## I can't connect, the window shows "Not working"
-You need to use the menu on the top left when you are in the game. See above under "How to use this mod"
 
 ## How many players are supported?
 There's currently no limit. But there could be more bugs when more than 2 players play together.
@@ -50,15 +54,13 @@ The mod is currently under heavy development, so we just support some basic feat
 - Powerlines.
 - Water pipes.
 - Zones.
+- Weather
 
 ## Are mods supported?
 We can't guarantee support for any mods, but mods that only modify buildings or similar things should be supported as long as all players have the exact same mods installed and activated.
 
 ## Are DLCs supported?
 DLCs could work if all players have the exact same DLCs installed and activated, but we don't support them explicitly at the moment.
-
-## Why do I have to send the savegame manually?
-We decided that syncing everything on join would be too difficult to implement, so we always want to start the synchronization at the same point for all players. Our plan is to automate the sending of the savegame to make it easier to use.
 
 ## Where can I find the game log?
 The CSM mod writes it's log data to `<Cities Install Dir>/multiplayer-logs/log-current.txt`
