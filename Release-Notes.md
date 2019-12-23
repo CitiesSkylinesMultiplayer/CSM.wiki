@@ -1,7 +1,7 @@
 These are the release notes for the steam mod.
 
 ## Latest development version (GitHub)
-- No new changes
+- Add Linux and MacOS support to install script
 
 ## 1912.11
 - Allow joining from the main menu (Send the save file automatically on connect)
