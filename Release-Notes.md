@@ -7,6 +7,7 @@ These are the release notes for the steam mod.
 - Sync most of the building settings
 - Sync names of most of the game objects
 - Sync the weather
+- Added setting to enable and disable debug logging (improves performance)
 - Prevent connecting if players have different DLCs
 - Numerous internal improvements (e.g. fixed the road pillar and water pipe bugs)
 
