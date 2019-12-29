@@ -1,6 +1,9 @@
 These are the release notes for the steam mod.
 
 ## Latest development version (GitHub)
+None yet
+
+## 1912.12 ([Github Release](https://github.com/DominicMaas/Tango/releases/tag/1912.12))
 - Add Linux and MacOS support to install script
 
 ## 1912.11
