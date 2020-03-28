@@ -3,6 +3,12 @@ These are the release notes for the steam mod.
 ## Latest development version (GitHub)
 None yet
 
+## 2003.3 ([Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291) and [Github](https://github.com/DominicMaas/Tango/releases/tag/v2003.3) Release)
+- Added /sync command for a client to resync themselves
+- Sync economy panel
+- Fix many economy desync issues
+- Fix for newest update of Cities: Skylines
+
 ## 1912.12 ([Github Release](https://github.com/DominicMaas/Tango/releases/tag/1912.12))
 - Add Linux and MacOS support to install script
 
