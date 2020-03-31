@@ -52,6 +52,10 @@ Message Queue:
   * On all events, update the server.
   * On incoming message, update client UI.
   
+### Steamworks
+
+Cities Skylines uses version 1.36 of the steamworks sdk (Feb 9, 2016), you can find a download [here](https://partner.steamgames.com/downloads/list).
+
 ### `ICities.dll` Extensions
 Here is a list of extensions that can be used in the ICities.dll (not much documentation elsewhere).
 
