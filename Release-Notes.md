@@ -3,6 +3,13 @@ These are the release notes for the steam mod.
 ## Latest development version (GitHub)
 None yet
 
+## 2005.13 Release
+- Possibility to save settings on join and hosting (like ip or username)
+- Display the names of mismatched DLCs when joining
+- Display warning when hosting with DLCs or other mods enabled
+- Fix for the "Joining..." panels when playing with more than 3 people
+- Other UI related improvements
+
 ## 2003.3 ([Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291) and [Github](https://github.com/DominicMaas/Tango/releases/tag/v2003.3) Release)
 - Added /sync command for a client to resync themselves
 - Sync economy panel
