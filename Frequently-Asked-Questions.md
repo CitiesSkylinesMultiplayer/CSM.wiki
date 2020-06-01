@@ -6,7 +6,7 @@ You can build a single city in Coop together with your friends.
 You can directly install it from the Steam Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291. If you want to download a newer build than what's uploaded on Steam, see the next question:
 
 ## How to install without using the Steam Workshop (e.g. Origin)?
-Please follow the instructions in the README file under Download & Install: https://github.com/DominicMaas/Tango/blob/master/README.md#download--install.
+Please follow the instructions in the README file under Download & Install: https://github.com/CitiesSkylinesMultiplayer/CSM/blob/master/README.md#download--install.
 
 ## How to use this mod?
 Install and enable the mod and then:
@@ -15,7 +15,6 @@ Install and enable the mod and then:
 
 1. Create a new game or open an existing game (if using an existing game, make a backup!)
 2. Click the `Multiplayer` button on the top-left of your screen.
-3. Click `Host Game`.
 4. Update any of the fields to your liking, click `Create Server`.
 
 ### Client
