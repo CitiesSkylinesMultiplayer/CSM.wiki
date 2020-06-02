@@ -1,20 +1,24 @@
 ## Latest development version (GitHub)
 None yet
 
-## 2005.13 ([Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291) and [Github](https://github.com/DominicMaas/Tango/releases/tag/v2005.13) Release)
+## 2006.21 ([Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291) and [Github](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2006.21) Release)
+- Change default port back to 4230
+- Fix port not updating in the manage game panel
+
+## 2005.13 ([Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291) and [Github](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2005.13) Release)
 - Possibility to save settings on join and hosting (like ip or username)
 - Display the names of mismatched DLCs when joining
 - Display warning when hosting with DLCs or other mods enabled
 - Fix for the "Joining..." panels when playing with more than 3 people
 - Other UI related improvements
 
-## 2003.3 ([Github](https://github.com/DominicMaas/Tango/releases/tag/v2003.3) Release)
+## 2003.3 ([Github](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2003.3) Release)
 - Added /sync command for a client to resync themselves
 - Sync economy panel
 - Fix many economy desync issues
 - Fix for newest update of Cities: Skylines
 
-## 1912.12 ([Github Release](https://github.com/DominicMaas/Tango/releases/tag/1912.12))
+## 1912.12 ([Github Release](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/1912.12))
 - Add Linux and MacOS support to install script
 
 ## 1912.11
