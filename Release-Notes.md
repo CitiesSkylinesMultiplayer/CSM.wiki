@@ -18,7 +18,7 @@ None yet
 - Fix many economy desync issues
 - Fix for newest update of Cities: Skylines
 
-## 1912.12 ([Github Release](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/1912.12))
+## 1912.12 ([Github](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/1912.12) Release)
 - Add Linux and MacOS support to install script
 
 ## 1912.11
