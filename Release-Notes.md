@@ -1,11 +1,18 @@
 ## Latest development version (GitHub)
 None yet
 
-## 2006.21 ([Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291) and [Github](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2006.21) Release)
+## 2008.44 ([Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291) and [Github](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2008.44) Release)
+- Synchronize actual game speed when slow computers are part of the game session
+- Improve synchronization of pause/play state and speed changes
+- Fix zone synchronization
+- Fix player pointers
+- Fix crash while joining
+
+## 2006.21 (Workshop and [Github](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2006.21) Release)
 - Change default port back to 4230
 - Fix port not updating in the manage game panel
 
-## 2005.13 ([Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291) and [Github](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2005.13) Release)
+## 2005.13 (Workshop and [Github](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2005.13) Release)
 - Possibility to save settings on join and hosting (like ip or username)
 - Display the names of mismatched DLCs when joining
 - Display warning when hosting with DLCs or other mods enabled
