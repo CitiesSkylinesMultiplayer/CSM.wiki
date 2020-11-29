@@ -1,5 +1,5 @@
 ## Latest development version (GitHub)
-None yet
+- Improve chat panel: Hides automatically, can be opened by pressing t
 
 ## 2008.44 ([Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291) and [Github](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2008.44) Release)
 - Synchronize actual game speed when slow computers are part of the game session
