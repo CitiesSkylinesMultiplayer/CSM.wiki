@@ -21,7 +21,10 @@ The purpose of this document is to aid us, the developers, with documentation of
 * Disasters
 * Net(road/tracks/more) deletion
 * Speed
-* Emergency vehicle AI? 
+* Emergency vehicle AI?
+* Timing of traffic lights
+* Stop/Give way signs
+* Vehicle size and trailers (if a delivery truck is spawned as a box truck on the client and a semi on the server)
 
 ### Thoughts about design architecture
 One of the things that makes this so hard is that the tiniest little difference can cause a complete desync. For example, if there's a delay in a road being upgraded on the client to a new road with a higher speed limit, that can cause a car to not make it in time to the next traffic lights. This in turn sets of a chain of events that cause a pile up with a building not getting it's demands fulfilled, which makes citizens unemployed. 
