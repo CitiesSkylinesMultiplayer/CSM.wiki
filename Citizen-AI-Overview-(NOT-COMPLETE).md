@@ -72,7 +72,6 @@ _The following classes have been reverse engineered from the game_
 * PrisonerAI
 * TaxiAI
 * TouristAI
-* TourLineAI?
 
 ## Snowfall
 * TramAI
@@ -101,6 +100,7 @@ _The following classes have been reverse engineered from the game_
 
 
 ## Parklife
+* TourLineAI?
 
 ## Industries
 * CargoPlaneAI?
