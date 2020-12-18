@@ -2,7 +2,7 @@
 Windows: Visual Studio 2017 & Cities: Skylines installed, be running Windows 10 and have developer mode enabled.
 Linux/MacOS: msbuild (e.g. mono-msbuild) for compilation and Powershell (pwsh) to run the scripts.
 
-### Installation
+### Building
 The mod can manually installed using the built in scripts. The following steps will guide you though this.
 This script will automatically pull in the required files (after specifying a folder), build the mod and then install it.
 
