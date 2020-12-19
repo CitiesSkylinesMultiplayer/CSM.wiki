@@ -1,6 +1,9 @@
 ## Latest development version (GitHub)
 - Improve chat panel: Hides automatically, can be opened by pressing t
 - Add player list with kick buttons for the host
+- Allow crossplay between Steam and Epic by only checking the major and minor version of the game
+- Fix speed and pause issues (all players should now be able to control the speed and pause state)
+- Change build script to allow for other platforms than Steam
 
 ## 2008.44 ([Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291) and [Github](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2008.44) Release)
 - Synchronize actual game speed when slow computers are part of the game session
