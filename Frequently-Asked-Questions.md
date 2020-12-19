@@ -3,10 +3,11 @@ This mod uses the client-server model.
 You can build a single city in Coop together with your friends.
 
 ### How to download this mod?
-You can directly install it from the Steam Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291. If you want to download a newer build than what's uploaded on Steam, see the next question:
+You can directly install it from the Steam Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291.
+For other platforms, see the next question:
 
-### How to install without using the Steam Workshop (e.g. Origin)?
-Please follow the instructions in the README file under Download & Install: https://github.com/CitiesSkylinesMultiplayer/CSM/blob/master/README.md#download--install.
+### How to install without using the Steam Workshop (e.g. Origin or Epic)?
+Please follow the instructions on the homepage: https://citiesskylinesmultiplayer.com/
 
 ### How to use this mod?
 Install and enable the mod and then:
@@ -20,7 +21,7 @@ Install and enable the mod and then:
 #### Client
 
 1. Click `Join Game` on the main menu.
-2. Enter the server and your information.
+2. Enter the server ip address and your information.
 3. Click `Connect to Server` and wait up to 60 seconds.
 
 ### Do I have to forward/open a port?
