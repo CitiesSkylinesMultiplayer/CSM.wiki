@@ -8,7 +8,7 @@ This script will automatically pull in the required files (after specifying a fo
 
 1. Open the `scripts` folder.
 2. Run the following command in powershell or bash (if pwsh is installed) `.\build.ps1 -Update -Build -Install`. This will copy dlls from your game, build the mod and then install it. 
-4. When you run this script, it will ask you for your Steam folder. This is the parent folder of the SteamApps directory where Cities is installed (Default folders can be seen below)
+4. When you run this script, it will ask you for your game installation folder.
 5. Run Cities: Skylines and enable the mod.
 
 ### Important locations
@@ -18,7 +18,7 @@ This script will automatically pull in the required files (after specifying a fo
 - Linux: `~/.steam/steam/`
 - MacOS: `~/Library/Application Support/Steam/`
 
-#### Game installation directory:
+#### Steam Game installation directory:
 - Windows: `<SteamDirectory>\SteamApps\common\Cities_Skylines\`
 - Linux/MacOS: `<SteamDirectory>/steamapps/common/Cities_Skylines/`
 
