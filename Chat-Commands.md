@@ -8,3 +8,4 @@
 |`/donate`|Find out how to support the mod developers|
 |`/clear`|Clear everything from the chat log.|
 |`/open-log`|Opens the multiplayer log.|
+|`/sync`|Redownloades the entire save game from the server. Use this to alleviate syncing issues|
