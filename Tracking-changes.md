@@ -23,3 +23,8 @@ The IgnoreHelper can also be used for special cases where an action should be ig
 
 //TODO: IgnoreHelper exception functions (are they actually needed?)
 
+### The [ArrayHandler](https://github.com/CitiesSkylinesMultiplayer/CSM/blob/master/src/Injections/ArrayHandler.cs)
+
+
+### Tracking iterator methods
+
