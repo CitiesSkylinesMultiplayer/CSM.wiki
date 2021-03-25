@@ -18,3 +18,9 @@ When a local CSM server is created, the server will contact the CSM GS to regist
 **Client:**
 Using the servers IP address (or token), the client will connect to the CSM GS, check that the server exists (based on ip or token) and then perform a NAT punchthrough to then connect the client directly to the server (using a randomly determined port by the router).
 
+### Bonus Features
+This system may give us some bonus features for free
+
+- Joining via token: This token can be exposed on the servers steam overlay, so you can simply right click their name in steam and join game (without leaking the IP address to everyone - but now that I think of this, I don't know if it would even help).
+- Server List: Since the CSM GS has to keep track of all connected servers, we now have an active server list. Might be possible to have an option let the user display their game on this list. By default, servers will always be hidden.
+
