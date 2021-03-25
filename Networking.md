@@ -12,6 +12,8 @@ A CSM Global Server runs on a static IP address not behind any routers (and by d
 
 The primary CSM Global Server runs at `gs.citiesskylinesmultiplayer.com:4240`.
 
+*In the future it would be good to have multiple CSM GS's that the user can choose from (maybe per region). But this is up to people donating spare VPS resources.*
+
 **Server:**
 When a local CSM server is created, the server will contact the CSM GS to register the new server, and ping it every 5 seconds. The CSM GS keeps the server in memory while it's running, and generates a unique token that can be used for connection (e.g. Steam Overlay). When a client requests access to the server, the NAT punchthrough magic will work.
 
