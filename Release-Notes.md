@@ -1,8 +1,12 @@
 ## Latest development version (GitHub)
+None yet
+
+## 2104.134 ([GitHub](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2104.134) Release)
 - Another try to fix the speed/pause issues
 - Multiplayer button can now be found in the pause menu
 - Use chirper as the chat
 - Build script improvements
+- Show release notes on every new version
 
 ## 2012.84 ([Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291) and [Github](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2012.84) Release)
 - Improve chat panel: Hides automatically, can be opened by pressing t
