@@ -26,7 +26,7 @@ Install and enable the mod and then:
 3. Click `Connect to Server` and wait up to 60 seconds.
 
 ### How do I access the chat (type commands or talk to players)?
-Press the `T` key on your keyboard and start typing. For a list of commands, type `/help`
+Press the `T` key on your keyboard and start typing. For a list of commands, type `/help`.
 
 ### Do I have to forward/open a port?
 The game tries to open the required port automatically through UPnP.
