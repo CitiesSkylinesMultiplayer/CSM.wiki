@@ -58,7 +58,7 @@ The mod is currently under heavy development, so we just support some basic feat
 - Weather
 
 ### Are mods supported?
-We can't guarantee support for any mods, but mods that only modify buildings or similar things should be supported as long as all players have the exact same mods installed and activated.
+We can't guarantee support for any mods, but mods that only modify buildings or similar things should be supported as long as all players have the exact same mods installed and activated. A list of known supported (or partially supported) mods can be found [here](https://citiesskylinesmultiplayer.com/#/supported-mods).
 
 ### Are DLCs supported?
 DLCs could work if all players have the exact same DLCs installed and activated, but we don't support them explicitly at the moment.
