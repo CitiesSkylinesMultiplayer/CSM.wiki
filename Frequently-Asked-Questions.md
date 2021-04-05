@@ -15,7 +15,7 @@ Install and enable the mod and then:
 #### Server
 
 1. Create a new game or open an existing game (if using an existing game, make a backup!)
-2. Open the main menu (Esc)
+2. Open the "Pause Menu" (ESC)
 3. Click the `Multiplayer` button on the top of the menu.
 4. Update any of the fields to your liking, click `Create Server`.
 
@@ -24,6 +24,9 @@ Install and enable the mod and then:
 1. Click `Join Game` on the main menu.
 2. Enter the server ip address and your information.
 3. Click `Connect to Server` and wait up to 60 seconds.
+
+### How do I access the chat (type commands or talk to players)?
+Press the `T` key on your keyboard and start typing. For a list of commands, type `/help`
 
 ### Do I have to forward/open a port?
 The game tries to open the required port automatically through UPnP.
