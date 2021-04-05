@@ -15,7 +15,8 @@ Install and enable the mod and then:
 #### Server
 
 1. Create a new game or open an existing game (if using an existing game, make a backup!)
-2. Click the `Multiplayer` button on the top-left of your screen.
+2. Open the main menu (Esc)
+3. Click the `Multiplayer` button on the top of the menu.
 4. Update any of the fields to your liking, click `Create Server`.
 
 #### Client
