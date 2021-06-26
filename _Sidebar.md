@@ -9,6 +9,8 @@
 * [Notes about Citizens/Traffic](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/Development-Notes:-Citizen-Traffic-AI)
 * [Notes on Extensions](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/Development-Notes:-Extensions)
 * [Notes on Save Games](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/Development-Notes:-Save-Games)
+* [Mod Support](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/Mod-support)
+  * [Basics of mod support](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/Basics-of-mod-support)
 * [Project structure](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/Project-structure)
   * [Tracking changes](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/Tracking-changes)
   * [Networking](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/Networking)
