@@ -10,7 +10,7 @@ It's best to take a read of the above resources before continuing, as the idea i
 
 A CSM Global Server runs on a static IP address not behind any routers (and by default, uses port `4240`), it's similar to the LMP Master Server. 
 
-The primary CSM Global Server runs at `gs.citiesskylinesmultiplayer.com:4240`.
+The primary CSM Global Server runs at `gs.citiesskylinesmultiplayer.com:4240`. (If you are using the testing client, the relay ip is `165.22.34.172`)
 
 *In the future it would be good to have multiple CSM GS's that the user can choose from (maybe per region). But this is up to people donating spare VPS resources.*
 
