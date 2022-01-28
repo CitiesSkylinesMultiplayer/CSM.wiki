@@ -1,18 +1,19 @@
 ## Latest development version (GitHub)
 (nothing new)
 
-## 2201.180 ([Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291) Release)
+## 2201.180 ([Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291) and [GitHub](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2201.180) Release)
 - Add basic support for Airports Update
+
   Note that neither the new free content (changing the trees on streets with trees) nor the DLC content (airports) will be fully synced for now
 
-## 2104.134 ([GitHub](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2104.134) Release)
+## 2104.134 (Workshop and [GitHub](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2104.134) Release)
 - Another try to fix the speed/pause issues
 - Multiplayer button can now be found in the pause menu
 - Use chirper as the chat
 - Build script improvements
 - Show release notes on every new version
 
-## 2012.84 ([Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291) and [Github](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2012.84) Release)
+## 2012.84 (Workshop and [Github](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2012.84) Release)
 - Improve chat panel: Hides automatically, can be opened by pressing t
 - Add player list with kick buttons for the host
 - Allow crossplay between Steam and Epic by only checking the major and minor version of the game
