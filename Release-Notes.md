@@ -1,5 +1,6 @@
 ## Latest development version (GitHub)
-None yet
+- Add basic support for Airports Update
+  Note that neither the new free content (changing the trees on streets with trees) nor the DLC content (airports) will be fully synced for now
 
 ## 2104.134 ([GitHub](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2104.134) Release)
 - Another try to fix the speed/pause issues
