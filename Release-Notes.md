@@ -1,4 +1,7 @@
 ## Latest development version (GitHub)
+(nothing new)
+
+## 2201.180 (Pending Release...)
 - Add basic support for Airports Update
   Note that neither the new free content (changing the trees on streets with trees) nor the DLC content (airports) will be fully synced for now
 
