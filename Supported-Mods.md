@@ -4,3 +4,5 @@
 
 ## Confirmed working
 Road Anarchy. (Client used mod and server could see roads edited with mod even without the mod installed)
+- [Mod Achievement Enabler](https://steamcommunity.com/sharedfiles/filedetails/?id=407055819&searchtext=achievement+)
+- [BigCity (25 tiles mod)](https://steamcommunity.com/sharedfiles/filedetails/?id=1270675750&searchtext=tiles)
