@@ -3,11 +3,11 @@ This mod uses the client-server model.<br/>
 You can build a single city in Coop together with your friends.
 
 ### How to download this mod?
-You can directly install it from the Steam Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291.<br/>
+You can directly install it from the Steam Workshop: [https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291](https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291).<br/>
 For other platforms, see the next question:
 
 ### How to install without using the Steam Workshop (e.g. Origin or Epic)?
-Please follow the instructions on the homepage: https://citiesskylinesmultiplayer.com/
+Please follow the instructions on the homepage: [https://citiesskylinesmultiplayer.com](https://citiesskylinesmultiplayer.com)
 
 ### How to use this mod?
 Install and enable the mod and then:
@@ -64,7 +64,7 @@ The mod is currently under heavy development, so we just support some basic feat
 - Weather
 
 ### Are mods supported?
-We can't guarantee support for any mods, but mods that only modify buildings or similar things should be supported as long as all players have the exact same mods installed and activated. A list of known supported (or partially supported) mods can be found [here](https://citiesskylinesmultiplayer.com/#/supported-mods).
+We can't guarantee support for any mods, but mods that only modify buildings or similar things should be supported as long as all players have the exact same mods installed and activated. A list of known supported (or partially supported) mods can be found [here]([https://citiesskylinesmultiplayer.com/supported-mods](https://citiesskylinesmultiplayer.com/supported-mods)).
 
 ### Are DLCs supported?
 DLCs could work if all players have the exact same DLCs installed and activated, but we don't support them explicitly at the moment.
@@ -80,11 +80,11 @@ The CSM mod writes it's log data to `<Cities Install Dir>/multiplayer-logs/log-c
 You can join our Discord Server: [https://discord.gg/RjACPhd](https://discord.gg/RjACPhd)
 
 ### Is it possible to donate to the project?
-Yes it is, you can donate at: https://www.patreon.com/CSM_MultiplayerMod
+Yes it is, you can donate at: [https://www.patreon.com/CSM_MultiplayerMod](https://www.patreon.com/CSM_MultiplayerMod)
 
 ### It doesn't work/Failed to connect
 1. Have you forwarded the port in your router (port 4230) and added an exception in your firewall?
-2. Do you have the most recent CSM version (check with /version in the chat. Most recent is 2012.84)?
+2. Do you have the most recent CSM version (check with `/version` in the chat. Most recent is 2012.84)?
 3. Did you enable the mod in the content manager?
 4. Do you both have the same mods/assets/DLCs?
 5. Are you using hamachi or radmin vpn? If yes, use the ip from those programs not the external given in the game.
