@@ -1,9 +1,11 @@
 ### What exactly does this mod provide?
-This mod uses the client-server model.<br/>
+This mod uses the client-server model.
+
 You can build a single city in Coop together with your friends.
 
 ### How to download this mod?
-You can directly install it from the Steam Workshop: [https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291](https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291).<br/>
+You can directly install it from the Steam Workshop: [https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291](https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291).
+
 For other platforms, see the next question:
 
 ### How to install without using the Steam Workshop (e.g. Origin or Epic)?
@@ -64,7 +66,7 @@ The mod is currently under heavy development, so we just support some basic feat
 - Weather
 
 ### Are mods supported?
-We can't guarantee support for any mods, but mods that only modify buildings or similar things should be supported as long as all players have the exact same mods installed and activated. A list of known supported (or partially supported) mods can be found [here]([https://citiesskylinesmultiplayer.com/supported-mods](https://citiesskylinesmultiplayer.com/supported-mods)).
+We can't guarantee support for any mods, but mods that only modify buildings or similar things should be supported as long as all players have the exact same mods installed and activated. A list of known supported (or partially supported) mods can be found [here](https://citiesskylinesmultiplayer.com/supported-mods).
 
 ### Are DLCs supported?
 DLCs could work if all players have the exact same DLCs installed and activated, but we don't support them explicitly at the moment.
