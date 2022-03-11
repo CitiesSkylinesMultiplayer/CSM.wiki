@@ -11,6 +11,7 @@
 * [Notes on Save Games](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/Development-Notes:-Save-Games)
 * [Mod Support](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/Mod-support)
   * [Modding API](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/modding-api)
+  * [Supported Mods](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/Supported-Mods)
 * [Project structure](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/Project-structure)
   * [Tracking changes](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/Tracking-changes)
   * [Networking](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/Networking)
