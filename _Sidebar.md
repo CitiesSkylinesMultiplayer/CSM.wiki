@@ -15,3 +15,4 @@
   * [Tracking changes](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/Tracking-changes)
   * [Networking](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/Networking)
   * [Applying changes](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/Applying-changes)
+* [Updating the Steam Listing](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/Update-Steam-Listing)
