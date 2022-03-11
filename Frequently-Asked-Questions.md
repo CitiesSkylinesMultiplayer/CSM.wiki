@@ -84,7 +84,7 @@ Yes it is, you can donate at: [https://www.patreon.com/CSM_MultiplayerMod](https
 
 ### It doesn't work/Failed to connect
 1. Have you forwarded the port in your router (port 4230) and added an exception in your firewall?
-2. Do you have the most recent CSM version (check with `/version` in the chat. Most recent is 2012.84)?
+2. Do you have the most recent CSM version (check with `/version` in the chat. Most recent is 2201.180)?
 3. Did you enable the mod in the content manager?
 4. Do you both have the same mods/assets/DLCs?
 5. Are you using hamachi or radmin vpn? If yes, use the ip from those programs not the external given in the game.
