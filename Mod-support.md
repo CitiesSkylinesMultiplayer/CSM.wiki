@@ -1,20 +1,27 @@
-# [DOCS TO BE REVIEWED STILL, DON'T CONSIDER THESE FINAL YET, ALSO THE CSM.API IS NOT PART OF MASTER BRANCH YET!]
-
-## Quick Links
-
-- [Download CSM.API](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/latest)
-- [How to implement CSM.API](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/Basics-of-mod-support)
-
 ## Introduction
-To start of, bare in mind mods are not supported officially by CSM, we are working on providing ways for mods to support multiplayer but that is up to each mod to implement their own features using CSM.API to enable multiplayer.
+As mods play an important role in the Cities: Skylines landscape, CSM aims to support the most important mods for the multiplayer experience.
 
-Having that said, mods that do not affect or add anything on the game other then graphics shouldn't impact your multiplayer gameplay.
+A few features are provided to make this possible. They will be explained in the following chapters.
 
-Recent works on CSM have provided CSM.API which allows other mods to support multiplayer through CSM.
+## Mod support status view
+When joining or hosting a game, a panel provides information on mod support status. The following states are possible:
+- Supported: The mod is explicitly supported and should work perfectly
+- Known to work: No explicit support is necessary, the mod is known to work
+- Unsupported: The mod is known to cause problems, you should disable and/or uninstall the mod for a flawless multiplayer experience
+- Unknown: Nothing is known about the mod, it may work but it might also cause problems. If you encounter any issues, disable and/or uninstall the mod.
 
-Known mods that do already support CSM:
- - None yet, if you want to implement CSM.API into a mod and need some support reach us on our Discord server [here](https://discord.gg/RjACPhd).
+Some mods are also classified as client-only mods that don't affect the multiplayer experience, although this property is only known for a defined set of mods.
 
-## How to add CSM support to other Mods
-We have an all section available [HERE](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/Basics-of-mod-support) on this, but if you want to get an headstart start by downloading the [latest stable version of CSM.API](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/latest)
+## Mod support API
+To support more complex mods with multiplayer, they can use our API to implement the synchronization logic. More information can be found here: [Modding API](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/modding-api)
 
+## Equality checking
+To provide a more seamless multiplayer experience, installed mods and assets are compared when joining other games.
+The following must be equal:
+- Mods with explicit multiplayer support
+- The built-in mods of Cities: Skylines (like Unlock All)
+- Any installed assets
+
+Other mods are not considered for now as they might work just fine even if it is unknown if they are supported.
+
+An overview of supported mods can be found here: [Supported mods](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/Supported-Mods)
