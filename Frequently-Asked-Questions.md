@@ -1,9 +1,9 @@
 ### What exactly does this mod provide?
-This mod uses the client-server model. 
+This mod uses the client-server model.<br/>
 You can build a single city in Coop together with your friends.
 
 ### How to download this mod?
-You can directly install it from the Steam Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291.
+You can directly install it from the Steam Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291.<br/>
 For other platforms, see the next question:
 
 ### How to install without using the Steam Workshop (e.g. Origin or Epic)?
@@ -27,6 +27,9 @@ Install and enable the mod and then:
 
 ### How do I access the chat (type commands or talk to players)?
 Press the `T` key on your keyboard and start typing. For a list of commands, type `/help`.
+
+### How to show the chat again after hiding it? 
+To toggle the chat, press the `T` key on your keyboard. 
 
 ### Do I have to forward/open a port?
 The game tries to open the required port automatically through UPnP.
@@ -66,6 +69,10 @@ We can't guarantee support for any mods, but mods that only modify buildings or 
 ### Are DLCs supported?
 DLCs could work if all players have the exact same DLCs installed and activated, but we don't support them explicitly at the moment.
 
+### It says "DLCs don't match"
+That means that your DLCs don't match ;)<br />
+You both need to have the exact same DLCs enabled, check in Steam to make sure that this is the case (Deluxe Edition also counts as a DLC!)
+
 ### Where can I find the game log?
 The CSM mod writes it's log data to `<Cities Install Dir>/multiplayer-logs/log-current.txt`
 
@@ -74,3 +81,16 @@ You can join our Discord Server: [https://discord.gg/RjACPhd](https://discord.gg
 
 ### Is it possible to donate to the project?
 Yes it is, you can donate at: https://www.patreon.com/CSM_MultiplayerMod
+
+### It doesn't work/Failed to connect
+1. Have you forwarded the port in your router (port 4230) and added an exception in your firewall?
+2. Do you have the most recent CSM version (check with /version in the chat. Most recent is 2012.84)?
+3. Did you enable the mod in the content manager?
+4. Do you both have the same mods/assets/DLCs?
+5. Are you using hamachi or radmin vpn? If yes, use the ip from those programs not the external given in the game.
+
+### I can't see X/The games are not synchronized
+1. Try to disable all other mods and DLCs
+2. Try restarting the games
+3. If it happens only sometimes, the client can type `/sync` into the chat to resync the game
+
