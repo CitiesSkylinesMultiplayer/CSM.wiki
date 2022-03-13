@@ -14,7 +14,7 @@ Also make sure that the port forwarding rule in your router configuration is app
 
 If the players still fail to connect to your server, then it is very likely that your ISP (internet service provider) is not supporting IPv4 port forwarding. If that is the case hamachi is your only option.
 
-### The game is stuck on'downloading save game'
+### The game is stuck on 'downloading save game'
 
 You are probably using an antivirus software (avast antivirus and malewarebytes are known to cause this issue). You need to disable/uninstall your antivirus software or grant full network access to cities skylines in your antivirus software settings.
 
