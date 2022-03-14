@@ -1,7 +1,8 @@
 ### What exactly does this mod provide?
-This mod uses the client-server model.
+This mod provides a Coop multiplayer experience for Cities: Skylines.
+You can build a single city together with your friends.
 
-You can build a single city in Coop together with your friends.
+One player opens their game as a server and the other players can join.
 
 ### How to download this mod?
 You can directly install it from the Steam Workshop: [https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291](https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291).
@@ -12,7 +13,7 @@ For other platforms, see the next question:
 Please follow the instructions on the homepage: [https://citiesskylinesmultiplayer.com](https://citiesskylinesmultiplayer.com)
 
 ### How to use this mod?
-Install and enable the mod and then:
+Install and enable the mod in the content manager and then:
 
 #### Server
 
@@ -20,22 +21,25 @@ Install and enable the mod and then:
 2. Open the "Pause Menu" (ESC)
 3. Click the `Multiplayer` button on the top of the menu.
 4. Update any of the fields to your liking, click `Create Server`.
+5. Make sure other players can reach your game. (See the "Do I have to forward/open a port?" section below)
 
 #### Client
 
 1. Click `Join Game` on the main menu.
-2. Enter the server ip address and your information.
+2. Enter the server IP address and your information.
 3. Click `Connect to Server` and wait up to 60 seconds.
 
 ### How do I access the chat (type commands or talk to players)?
 Press the `T` key on your keyboard and start typing. For a list of commands, type `/help`.
 
 ### How to show the chat again after hiding it? 
-To toggle the chat, press the `T` key on your keyboard. 
+To toggle the chat, press the `T` key on your keyboard or click on the Chirper icon.
 
 ### Do I have to forward/open a port?
 The game tries to open the required port automatically through UPnP.
 If this fails, the host will have to manually port-forward the UDP port that was set in the `Host game` menu (defaults to 4230) on their router.
+An alternative is to use a proxy service like Hamachi or Radmin VPN.
+Further troubleshooting guidance can be found in the following wiki page: [Common issues](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/Common-issues)
 
 ### Do others than the host also have to forward/open a port?
 No, only the host needs to open a port.
@@ -48,7 +52,8 @@ If you're playing over a tunneling service like for example Hamachi you need to 
 There's currently no limit. But there could be more bugs when more than 2 players play together.
 
 ### Which game features are currently synced?
-The mod is currently under heavy development, so we just support some basic features like money, buildings, roads, zones, areas, water and electricity networks. List:
+We currently support most features of the base game, but not the DLCs. Population and vehicles are currently not synced.
+List of synced items: 
 
 #### Synced Items
 - Roads (including settings).
@@ -58,15 +63,15 @@ The mod is currently under heavy development, so we just support some basic feat
 - Game speed.
 - Money (still buggy).
 - Demand.
-- Tax (Sync but be aware that it does not show on the UI).
-- Budget (Sync but be aware that it does not show on the UI).
+- Tax.
+- Budget.
 - Powerlines.
 - Water pipes.
 - Zones.
 - Weather
 
 ### Are mods supported?
-We can't guarantee support for any mods, but mods that only modify buildings or similar things should be supported as long as all players have the exact same mods installed and activated. A list of known supported (or partially supported) mods can be found [here](https://citiesskylinesmultiplayer.com/supported-mods).
+We now have an official modding API. This means that other mod's developers can implement multiplayer support. Currently, there is not much supported here, but assets should work fine. The mod will check that both sides have the same assets installed. A list of known supported (or partially supported) mods can be found [here](https://citiesskylinesmultiplayer.com/supported-mods).
 
 ### Are DLCs supported?
 DLCs could work if all players have the exact same DLCs installed and activated, but we don't support them explicitly at the moment.
@@ -76,7 +81,9 @@ That means that your DLCs don't match ;)<br />
 You both need to have the exact same DLCs enabled, check in Steam to make sure that this is the case (Deluxe Edition also counts as a DLC!)
 
 ### Where can I find the game log?
-The CSM mod writes it's log data to `<Cities Install Dir>/multiplayer-logs/log-current.txt`
+The CSM mod writes it's log data to `%localappdata%/Colossal Order/Cities_Skylines/multiplayer-logs/` (on Windows).
+See [Folder structure](https://skylines.paradoxwikis.com/Folder_Structure) on where to find the `Cities_Skylines` folder on other platforms.
+You can also type `/open-log` into the in-game chat to open the current log file.
 
 ### Where can I get more help?
 You can join our Discord Server: [https://discord.gg/RjACPhd](https://discord.gg/RjACPhd)
@@ -86,10 +93,12 @@ Yes it is, you can donate at: [https://www.patreon.com/CSM_MultiplayerMod](https
 
 ### It doesn't work/Failed to connect
 1. Have you forwarded the port in your router (port 4230) and added an exception in your firewall?
-2. Do you have the most recent CSM version (check with `/version` in the chat. Most recent is 2201.180)?
+2. Do you have the most recent CSM version (check with `/version` in the chat)?
 3. Did you enable the mod in the content manager?
 4. Do you both have the same mods/assets/DLCs?
 5. Are you using hamachi or radmin vpn? If yes, use the ip from those programs not the external given in the game.
+6. Make sure that your firewall and anti-virus software allow Cities: Skylines to access the internet.
+Further troubleshooting guidance can be found at the [Common issues](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/Common-issues) wiki page.
 
 ### I can't see X/The games are not synchronized
 1. Try to disable all other mods and DLCs
