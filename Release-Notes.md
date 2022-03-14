@@ -1,5 +1,12 @@
 ## Latest development version (GitHub)
-(nothing new)
+- Sync changed service/public transport vehicles
+- Sync soil trade
+- Sync street tree upgrades
+- Add modding API (an interface for other mod developers to implement multiplayer support)
+- Require assets and supported mods to be equal: Only players with the exact same assets and supported mods can join
+- Show mod support information when hosting or joining a game
+- Fix crash with Loading Screen Mod so it should work now
+- Fix issues with different screen resolutions
 
 ## 2201.180 ([Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291) and [GitHub](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2201.180) Release)
 - Add basic support for Airports Update
