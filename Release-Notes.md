@@ -1,4 +1,7 @@
 ## Latest development version (GitHub)
+- CSM now checks for updates (more useful for manual downloads since steam automatically updates the mod)
+- CSM can now check if your server's port is reachable from the outside internet
+- IP address check is now done from a custom CSM server
 - Sync changed service/public transport vehicles
 - Sync soil trade
 - Sync street tree upgrades
