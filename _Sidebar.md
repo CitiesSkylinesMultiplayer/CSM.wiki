@@ -3,7 +3,7 @@
 * [Chat Commands](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/Chat-Commands)
 * [Release Notes](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/Release-Notes)
 * [Supported Mods](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/Supported-Mods)
-* [Common issues](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/Common-issues)
+* [Common Issues](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/Common-issues)
 
 ### Developer resources
 * [Developer resources](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/Developer-Resources)
