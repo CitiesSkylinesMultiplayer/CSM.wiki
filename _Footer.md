@@ -1,0 +1,1 @@
+_This mod is in no way affiliated with Cities: Skylines or Paradox Interactive / Colossal Order._
