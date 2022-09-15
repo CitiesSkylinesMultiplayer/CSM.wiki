@@ -1,5 +1,7 @@
 ## Latest development version (GitHub)
-- na
+- Updated copyright on all mod dlls and project license
+- Fixed issue causing log files on unix (linux and macos) to format incorrectly
+- Fixed issue that prevented users from joining a server if they had no mods installed
 
 ## 2209.211 ([Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291) and [GitHub](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2209.211) Release)
 - Support Plazas & Promenades Update
