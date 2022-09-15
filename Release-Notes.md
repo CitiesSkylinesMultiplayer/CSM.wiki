@@ -15,7 +15,7 @@
 - Fix crash with Loading Screen Mod so it should work now
 - Fix issues with different screen resolutions
 
-## 2201.180 ([Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291) and [GitHub](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2201.180) Release)
+## 2201.180 (Workshop and [GitHub](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2201.180) Release)
 - Add basic support for Airports Update
 
   Note that neither the new free content (changing the trees on streets with trees) nor the DLC content (airports) will be fully synced for now
