@@ -3,7 +3,7 @@
 Make sure you followed all steps on the [official website](https://citiesskylinesmultiplayer.com/) specifically 1.Manual Download and 2.Installer
 
 ### I can't connect to a server (failed to connect to server)
-**Hamchi:** Please watch [this](https://youtu.be/aYFzwULLrb0) tutorial and make sure you've done all steps shown in the video.
+**Hamachi:** Please watch [this](https://youtu.be/aYFzwULLrb0) tutorial and make sure you've done all steps shown in the video.
 
 If the error still appears, allow network access for hamachi in your firewall settings. For that you need to follow [this](https://support.logmeininc.com/central/help/resolving-hamachi-request-timed-out-for-windows-firewall) guide.
 
