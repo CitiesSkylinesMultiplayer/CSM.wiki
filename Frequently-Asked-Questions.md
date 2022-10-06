@@ -52,23 +52,8 @@ If you're playing over a tunneling service like for example Hamachi you need to 
 There's currently no limit. But there could be more bugs when more than 2 players play together.
 
 ### Which game features are currently synced?
-We currently support most features of the base game, but not the DLCs. Population and vehicles are currently not synced.
-List of synced items: 
 
-#### Synced Items
-- Roads (including settings).
-- Buildings (including settings).
-- Transport lines (including settings).
-- Play/pause state.
-- Game speed.
-- Money (still buggy).
-- Demand.
-- Tax.
-- Budget.
-- Powerlines.
-- Water pipes.
-- Zones.
-- Weather
+Please click [here](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/Supported-Features) to view information on what is currently synced and not synced.
 
 ### Are mods supported?
 We now have an official modding API. This means that other mod's developers can implement multiplayer support. Currently, there is not much supported here, but assets should work fine. The mod will check that both sides have the same assets installed. A list of known supported (or partially supported) mods can be found [here](https://citiesskylinesmultiplayer.com/supported-mods).
