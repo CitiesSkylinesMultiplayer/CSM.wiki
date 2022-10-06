@@ -4,6 +4,8 @@
 
 ## Partially Working
 
+Mods that partially work generally require the clients to type in `/sync` to the chat in order to sync up to the servers map changes.
+
 - 81 tiles (`/sync` as a temporary fix)
 - Fine road tool (`/sync` as a temporary fix)
 - Move It! (some features don't work, server makes changes, then clients `/sync`)
