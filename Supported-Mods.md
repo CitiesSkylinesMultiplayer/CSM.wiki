@@ -1,3 +1,15 @@
+## Not Supported / Not Working
+
+- TM:PE
+
+## Partially Working
+
+- 81 tiles (`/sync` as a temporary fix)
+- Fine road tool (`/sync` as a temporary fix)
+- Move It! (some features don't work, server makes changes, then clients `/sync`)
+- Prop and tree anarchy (`/sync` as a temporary fix)
+- Fine road anarchy (`/sync` as a temporary fix)
+
 ## Officially supported
 
 - [Remove Chirper](https://steamcommunity.com/sharedfiles/filedetails/?id=810373922), [Disable Chirper](https://steamcommunity.com/sharedfiles/filedetails/?id=422603366) or [Chirp Remover](https://steamcommunity.com/sharedfiles/filedetails/?id=411307025)
