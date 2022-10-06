@@ -15,6 +15,11 @@
 - [Remove Chirper](https://steamcommunity.com/sharedfiles/filedetails/?id=810373922), [Disable Chirper](https://steamcommunity.com/sharedfiles/filedetails/?id=422603366) or [Chirp Remover](https://steamcommunity.com/sharedfiles/filedetails/?id=411307025)
 
 ## Confirmed working
+- Auto Line colour
+- Extended Public Transport UI
+- Automatic Bulldoze v2
+- Network Extensions 2
+- Find it
 - [Loading Screen Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=667342976)
 - [More Aspect Ratios](https://steamcommunity.com/sharedfiles/filedetails/?id=561218257)
 - Road Anarchy. (Client used mod and server could see roads edited with mod even without the mod installed)
