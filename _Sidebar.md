@@ -3,6 +3,7 @@
 * [Common Issues](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/Common-issues)
 * [Frequently Asked Questions](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/Frequently-Asked-Questions)
 * [Release Notes](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/Release-Notes)
+* [Supported Features](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/Supported-Features)
 * [Supported Mods](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/Supported-Mods)
 
 ### Developer resources
