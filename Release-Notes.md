@@ -1,5 +1,6 @@
 ## Latest development version (GitHub)
-None yet
+- Fixed issue where CSM would take into account the order of mods when checking to see if client and server are compatible 
+- Update to Cities 1.15.1
 
 ## 2209.221 ([Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291) and [GitHub](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2209.221) Release)
 - Updated copyright on all mod dlls and project license
