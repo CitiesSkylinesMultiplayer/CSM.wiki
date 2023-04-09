@@ -2,6 +2,7 @@
 
 - Implement hole punching over our API server (VPNs like Hamachi should no longer be needed)
 - Implement joining over the Steam friends menu
+- Implement new player cursor synchronization to replace the old player pointers
 
 
 ## 2211.229 ([Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291) and [GitHub](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2211.229) Release)
