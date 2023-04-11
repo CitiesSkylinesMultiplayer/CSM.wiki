@@ -22,14 +22,18 @@ This script will automatically pull in the required files (after specifying a fo
 - Windows: `<SteamDirectory>\SteamApps\common\Cities_Skylines\`
 - Linux/MacOS: `<SteamDirectory>/steamapps/common/Cities_Skylines/`
 
+#### Cities data folder:
+- Windows: `%LOCALAPPDATA%\Colossal Order\Cities_Skylines`
+- Linux: `~/.local/share/Colossal Order/Cities_Skylines`
+- MacOS: `~/Library/Application Support/Colossal Order/Cities_Skylines`
+
 #### Mod installation folder:
-- Windows: `%LOCALAPPDATA%\Colossal Order\Cities_Skylines\Addons\Mods`
-- Linux: `~/.local/share/Colossal Order/Cities_Skylines/Addons/Mods`
-- MacOS: `~/Library/Application Support/Colossal Order/Cities_Skylines/Addons/Mods`
+- Windows: `<CitiesDataFolder>\Addons\Mods`
+- Linux/MacOS: `<CitiesDataFolder>/Addons/Mods`
 
 #### CSM log:
-- Windows: `<GameInstallationDirectory>\multiplayer-logs\log-current.txt`
-- Linux/MacOS: `<GameInstallationDirectory>/multiplayer-logs/log-current.txt`
+- Windows: `<CitiesDataFolder>\multiplayer-logs\log-current.txt`
+- Linux/MacOS: `<CitiesDataFolder>/multiplayer-logs/log-current.txt`
 
 #### Game log:
 - Windows: `<GameInstallationDirectory>\Cities_Data\output_log.txt`
