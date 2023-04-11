@@ -24,11 +24,8 @@ now go to your cities skylines game folder and select cities.exe. Click on add a
 
 ### The game doesn't unpause/The message 'wait until all player have reached the same game speed' doesn't go away
 
-all players must type `/sync` in chat. If it still doesn't start the game, then all players need to restart their game and maybe their PCs
+all players must type `/sync` in chat. If it still doesn't start the game, then all players need to restart their game.
 
 
 
 **If you have still issues with this mod, then feel free to join our [discord server](https://discord.com/invite/RjACPhd) and we're happy to help you!**
-
-### The game crashes when joining a game
-You have probably the loading screen mod installed. Please disable/uninstall it.
