@@ -1,7 +1,7 @@
 ## Latest development version (GitHub)
 
 Features
-- Better NAT traversal, VPNs like Hamachi should no longer be needed
+- Better NAT traversal, VPNs like Hamachi should no longer be needed (now using our API server to negotiate connections)
 - You can now join your friends using the Steam friends menu
 - Implement new player cursor synchronization to replace the old player pointers
 - Display progress while downloading save games
