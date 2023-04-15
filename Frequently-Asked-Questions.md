@@ -38,8 +38,10 @@ To toggle the chat, press the `T` key on your keyboard or click on the Chirper i
 ### Do I have to forward/open a port?
 The mod tries to open the required port automatically through UPnP.
 Additionally, it will use a technique called NAT hole punching to pass through routers and firewalls. This is used by many games and should work fine in most cases.
+
 You can check if your game is accessible from the internet by opening the "Manage game" panel from the Multiplayer menu.
 If is not reachable, the host will have to manually port-forward the UDP port that was set in the `Host game` menu (defaults to 4230) on their router and possibly firewall.
+
 An alternative to this is to use a proxy service like Hamachi, ZeroTier or Radmin VPN.
 Further troubleshooting guidance can be found in the following wiki page: [Common issues](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/Common-issues)
 
