@@ -36,16 +36,19 @@ Press the `T` key on your keyboard and start typing. For a list of commands, typ
 To toggle the chat, press the `T` key on your keyboard or click on the Chirper icon.
 
 ### Do I have to forward/open a port?
-The game tries to open the required port automatically through UPnP.
-If this fails, the host will have to manually port-forward the UDP port that was set in the `Host game` menu (defaults to 4230) on their router.
-An alternative is to use a proxy service like Hamachi or Radmin VPN.
+The mod tries to open the required port automatically through UPnP.
+Additionally, it will use a technique called NAT hole punching to pass through routers and firewalls. This is used by many games and should work fine in most cases.
+You can check if your game is accessible from the internet by opening the "Manage game" panel from the Multiplayer menu.
+If is not reachable, the host will have to manually port-forward the UDP port that was set in the `Host game` menu (defaults to 4230) on their router and possibly firewall.
+An alternative to this is to use a proxy service like Hamachi, ZeroTier or Radmin VPN.
 Further troubleshooting guidance can be found in the following wiki page: [Common issues](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/Common-issues)
 
 ### Do others than the host also have to forward/open a port?
-No, only the host needs to open a port.
+No, but if you encounter further issues you can try allowing Cities: Skylines through your local firewall.
 
 ### What's the IP address I need to connect to?
 The host can look up the local (when you're playing over LAN) or external (when playing over the internet) IP address in the Host Game menu. The clients need to enter this address to connect.
+When playing on Steam, you can also connect through the friends menu by clicking on "Join game".
 If you're playing over a tunneling service like for example Hamachi you need to use the IP address that is provided there.
 
 ### How many players are supported?
@@ -77,12 +80,13 @@ You can join our Discord Server: [https://discord.gg/RjACPhd](https://discord.gg
 Yes it is, you can donate at: [https://www.patreon.com/CSM_MultiplayerMod](https://www.patreon.com/CSM_MultiplayerMod)
 
 ### It doesn't work/Failed to connect
-1. Have you forwarded the port in your router (port 4230) and added an exception in your firewall?
-2. Do you have the most recent CSM version (check with `/version` in the chat)?
-3. Did you enable the mod in the content manager?
-4. Do you both have the same mods/assets/DLCs?
-5. Are you using hamachi or radmin vpn? If yes, use the ip from those programs not the external given in the game.
-6. Make sure that your firewall and anti-virus software allow Cities: Skylines to access the internet.
+1. Did you enable the mod in the content manager?
+2. Does the "Manage game" menu of the host show that the game is reachable from the internet?
+3. If not, have you forwarded the port in your router (port 4230) and added an exception in your firewall (or use a VPN like Hamachi)?
+4. Do you have the most recent CSM version (check with `/version` in the chat)?
+5. Do you both have the same mods/assets/DLCs?
+6. Are you using hamachi or radmin vpn? If yes, use the ip from those programs not the external given in the game.
+7. Make sure that your firewall and anti-virus software allow Cities: Skylines to access the internet.
 Further troubleshooting guidance can be found at the [Common issues](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/Common-issues) wiki page.
 
 ### I can't see X/The games are not synchronized
