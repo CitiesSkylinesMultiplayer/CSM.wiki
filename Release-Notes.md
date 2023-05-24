@@ -1,5 +1,14 @@
 ## Latest development version (GitHub)
 
+...
+
+## 2211.229 ([Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291) and [GitHub](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2211.229) Release)
+
+- Fix problems of new hotels update
+- Fix exception reported by a few members on Discord
+
+## 2304.267 ([Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291) and [GitHub](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2304.267) Release)
+
 Features
 - Better NAT traversal, VPNs like Hamachi should no longer be needed (now using our API server to negotiate connections)
 - You can now join your friends using the Steam friends menu
@@ -11,7 +20,6 @@ Fixes
 - Handle timeouts while joining correctly
 - Fix several exceptions that were shown in the log
 - Fix some game crashes
-
 
 ## 2211.229 ([Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291) and [GitHub](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2211.229) Release)
 
