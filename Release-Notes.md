@@ -2,7 +2,7 @@
 
 ...
 
-## 2211.229 ([Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291) and [GitHub](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2211.229) Release)
+## 2305.270 ([Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291) and [GitHub](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2305.270) Release)
 
 - Fix problems of new hotels update
 - Fix exception reported by a few members on Discord
