@@ -1,6 +1,8 @@
 ## Latest development version (GitHub)
 
-...
+- Synchronize zone grid settings (Left/Right/Both/None)
+- Improve transport lines -> Should be far more stable now
+- Fix update of loans tab
 
 ## 2305.270 ([Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291) and [GitHub](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2305.270) Release)
 
