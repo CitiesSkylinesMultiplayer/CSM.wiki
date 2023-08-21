@@ -10,7 +10,7 @@ Fixes
 - Fix problems of new hotels update
 - Fix exception reported by a few members on Discord
 
-## 2304.267 ([Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291) and [GitHub](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2304.267) Release)
+## 2304.267 (Workshop and [GitHub](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2304.267) Release)
 
 Features
 - Better NAT traversal, VPNs like Hamachi should no longer be needed (now using our API server to negotiate connections)
@@ -24,7 +24,7 @@ Fixes
 - Fix several exceptions that were shown in the log
 - Fix some game crashes
 
-## 2211.229 ([Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291) and [GitHub](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2211.229) Release)
+## 2211.229 (Workshop and [GitHub](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2211.229) Release)
 
 ### Features
 - Support Roads and Vehicles Update
@@ -32,7 +32,7 @@ Fixes
 ### Fixes
 - Ignore order of mods for compatibility
 
-## 2209.221 ([Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291) and [GitHub](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2209.221) Release)
+## 2209.221 (Workshop and [GitHub](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2209.221) Release)
 - Updated copyright on all mod dlls and project license
 - Fixed issue causing log files on unix (linux and macos) to format incorrectly
 - Fixed issue that prevented users from joining a server if they had no mods installed
