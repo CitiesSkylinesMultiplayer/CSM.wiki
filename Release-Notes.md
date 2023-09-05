@@ -1,8 +1,27 @@
 ## Latest development version (GitHub)
 
+Features
 - Synchronize zone grid settings (Left/Right/Both/None)
+- Show DLC support information when starting a server
+  - Don't show DLC warning popup anymore
+  - Instead, display DLC support when starting server or joining game (next to the mod support)
+- Sync district style (e.g. for European Suburbia Content Creator pack)
+- Sync Match Day DLC
+  - Synchronize result of football events
+- Sync Campus DLC
+  - Sync all interactions in the campus management panel (buying grant, setting academic staff, cheerleading budget, coaches count, ticket prices, varsity color and varsity identity)
+  - Sync district park policies (=Campus Area policies and more)
+  - Sync campus upgrades and statistics when the academic year ends
+
+Improvements
 - Improve transport lines -> Should be far more stable now
+- Detect various sync problems when exceptions occurred during CSM controlled execution
+
+Fixes
 - Fix update of loans tab
+- Ignore christmas DLC when joining as it only adds music
+- Fix ticket prize synchronization for sports matches
+
 
 ## 2305.270 ([Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291) and [GitHub](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2305.270) Release)
 
