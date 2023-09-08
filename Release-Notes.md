@@ -2,6 +2,8 @@
 
 Features
 - Synchronize zone grid settings (Left/Right/Both/None)
+- Sync building variations (e.g. parking garage)
+- Sync road adjustments (third tab in the road info menu)
 - Show DLC support information when starting a server
   - Don't show DLC warning popup anymore
   - Instead, display DLC support when starting server or joining game (next to the mod support)
