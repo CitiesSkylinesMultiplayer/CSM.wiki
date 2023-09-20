@@ -1,14 +1,9 @@
-We currently support most features of the base game, take a look at the list below for more detail.
+We currently support most features of the base game and some DLCs, take a look at the list below for more detail.
 
 ## Not Supported
 
-- DLCs
 - Population
 - Vehicles
-
-## Planned
-
-## In Progress
 
 ## Supported (Synced)
 
@@ -25,3 +20,19 @@ We currently support most features of the base game, take a look at the list bel
 - Water pipes
 - Zones
 - Weather
+
+## Supported DLCs
+
+- Content Creator Packs
+- Deluxe Edition
+- Match Day
+- Green Cities
+- Snowfall
+- Mass Transit
+- Campus
+
+## Unsupported DLCs
+- Concerts (Settings not synced)
+- Natural Disasters (Disasters not synced)
+
+Other DLCs are still untested, but it is possible that their features already work (partially).
