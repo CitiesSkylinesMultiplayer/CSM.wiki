@@ -64,7 +64,7 @@ Please click [here](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/Suppor
 We now have an official modding API. This means that other mod's developers can implement multiplayer support. Currently, there is not much supported here, but assets should work fine. The mod will check that both sides have the same assets installed. A list of known supported (or partially supported) mods can be found [here](https://citiesskylinesmultiplayer.com/supported-mods).
 
 ### Are DLCs supported?
-DLCs could work if all players have the exact same DLCs installed and activated, but we don't support them explicitly at the moment.
+Some DLCs are already supported, others are being worked on. You can find the list of supported DLCs [here](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/Supported-Features). Just make sure that all players have the same DLCs installed/activated.
 
 ### It says "DLCs don't match"
 That means that your DLCs don't match ;)<br />
