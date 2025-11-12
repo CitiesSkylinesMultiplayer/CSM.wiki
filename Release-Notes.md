@@ -2,7 +2,7 @@
 
 --
 
-## 2511.296 Planned Release
+## 2511.296 ([Github](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2511.296) Release)
 
 Features
 - Support Industries DLC
