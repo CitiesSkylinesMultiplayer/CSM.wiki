@@ -30,9 +30,10 @@ We currently support most features of the base game and some DLCs, take a look a
 - Snowfall
 - Mass Transit
 - Campus
+- Concerts
+- Industries
 
 ## Unsupported DLCs
-- Concerts (Settings not synced)
 - Natural Disasters (Disasters not synced)
 
 Other DLCs are still untested, but it is possible that their features already work (partially).
