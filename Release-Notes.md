@@ -1,8 +1,27 @@
 ## Latest development version (GitHub)
 
-na
-
 --
+
+## 2511.296 Planned Release
+
+Features
+- Support Industries DLC
+  - Sync initial variation of industry buildings
+  - Sync changing the variation of industry buildings
+- Support Concerts DLC
+  - Sync changing the ticket price
+  - Sync chance of concert being a success
+  - Improve setting the security budget
+
+-> Concerts, Green Cities, Industries and Mass Transit DLCs are now declared supported
+
+Improvements
+- Campus DLC
+  - Sync changing the color of varsity sports matches
+- Improve mod equality check when joining
+
+Fixes
+- Try to fix changing the style of a district
 
 ## 2309.286 ([Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291) and [GitHub](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2309.286) Release)
 
