@@ -2,6 +2,9 @@
 
 --
 
+## 2511.301 ([Github](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2511.301) Release)
+- Add notification about TM:PE addon
+
 ## 2511.296 ([Github](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2511.296) Release)
 
 Features
