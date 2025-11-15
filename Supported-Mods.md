@@ -16,6 +16,9 @@ Mods that partially work generally require the clients to type in `/sync` to the
 
 - [Remove Chirper](https://steamcommunity.com/sharedfiles/filedetails/?id=810373922), [Disable Chirper](https://steamcommunity.com/sharedfiles/filedetails/?id=422603366) or [Chirp Remover](https://steamcommunity.com/sharedfiles/filedetails/?id=411307025)
 
+## Supported with external mod
+- [Traffic Manager: President Edition](https://steamcommunity.com/sharedfiles/filedetails/?id=1637663252) with addon mod [CSM.TmpeSync](https://steamcommunity.com/sharedfiles/filedetails/?id=3600743038)
+
 ## Confirmed working
 - Auto Line colour
 - Extended Public Transport UI
