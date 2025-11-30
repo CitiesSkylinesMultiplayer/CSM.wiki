@@ -2,7 +2,7 @@
 
 --
 
-## 2511.301 ([Github](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2511.301) Release)
+## 2511.301 ([Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291) and [Github](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2511.301) Release)
 - Add notification about TM:PE addon
 
 ## 2511.296 ([Github](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2511.296) Release)
@@ -26,7 +26,7 @@ Improvements
 Fixes
 - Try to fix changing the style of a district
 
-## 2309.286 ([Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291) and [GitHub](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2309.286) Release)
+## 2309.286 (Workshop and [GitHub](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2309.286) Release)
 
 Features
 - Synchronize zone grid settings (Left/Right/Both/None)
