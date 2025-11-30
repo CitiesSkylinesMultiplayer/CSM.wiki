@@ -53,7 +53,7 @@ Fixes
 - Fix ticket prize synchronization for sports matches
 
 
-## 2305.270 ([Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291) and [GitHub](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2305.270) Release)
+## 2305.270 (Workshop and [GitHub](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2305.270) Release)
 
 Fixes
 - Fix problems of new hotels update
