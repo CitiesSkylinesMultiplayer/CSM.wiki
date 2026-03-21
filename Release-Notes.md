@@ -2,6 +2,10 @@
 
 --
 
+## 2603.207 ([Github](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2603.207) Release)
+- Make UPnP optional for security
+- Basic RaceDay patch support
+
 ## 2511.301 ([Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291) and [Github](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2511.301) Release)
 - Add notification about TM:PE addon
 
