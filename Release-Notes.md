@@ -2,7 +2,7 @@
 
 --
 
-## 2603.207 ([Github](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2603.207) Release)
+## 2603.307 ([Github](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2603.307) Release)
 - Make UPnP optional for security
 - Basic RaceDay patch support
 
