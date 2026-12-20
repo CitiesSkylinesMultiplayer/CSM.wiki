@@ -5,12 +5,12 @@ You can build a single city together with your friends.
 One player opens their game as a server and the other players can join.
 
 ### How to download this mod?
-You can directly install it from the Steam Workshop: [https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291](https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291).
+You can install it directly from the [CSM Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291).
 
 For other platforms, see the next question:
 
 ### How to install without using the Steam Workshop (e.g. Origin or Epic)?
-Please follow the instructions on the homepage: [https://citiesskylinesmultiplayer.com](https://citiesskylinesmultiplayer.com/#getting-started)
+Please follow the [installation instructions on the homepage](https://citiesskylinesmultiplayer.com/#getting-started).
 
 ### How to use this mod?
 Install and enable the mod in the Content Manager, then:
@@ -61,13 +61,13 @@ There's no limit by default, but the host can set one in the `Max Players` field
 
 ### Which game features are currently synced?
 
-Please click [here](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/Supported-Features) to view information on what is currently synced and not synced.
+See the [Supported Features](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/Supported-Features) wiki page for what is currently synced and not synced.
 
 ### Are mods supported?
-We now have an official modding API. This means that other mods' developers can implement multiplayer support. Currently, there is not much supported here, but assets should work fine. The mod will check that both sides have the same assets installed. A list of known supported (or partially supported) mods can be found [here](https://citiesskylinesmultiplayer.com/supported-mods).
+We now have an official modding API. This means that other mods' developers can implement multiplayer support. Currently, there is not much supported here, but assets should work fine. The mod will check that both sides have the same assets installed. You can find a [list of known supported (or partially supported) mods](https://citiesskylinesmultiplayer.com/supported-mods) on the website.
 
 ### Are DLCs supported?
-Some DLCs are already supported, others are being worked on. You can find the list of supported DLCs [here](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/Supported-Features). Just make sure that all players have the same DLCs installed/activated.
+Some DLCs are already supported, others are being worked on. You can find the [list of supported DLCs](https://github.com/CitiesSkylinesMultiplayer/CSM/wiki/Supported-Features) on the Supported Features wiki page. Just make sure that all players have the same DLCs installed/activated.
 
 ### It says "DLCs don't match"
 That means that your DLCs don't match ;)<br />
@@ -79,10 +79,10 @@ See [Folder structure](https://skylines.paradoxwikis.com/Folder_Structure) on wh
 You can also type `/open-log` into the in-game chat to open the current log file.
 
 ### Where can I get more help?
-You can join our Discord Server: [https://discord.gg/RjACPhd](https://discord.gg/RjACPhd)
+You can join our [Discord server](https://discord.gg/RjACPhd).
 
 ### Is it possible to donate to the project?
-Yes, you can donate at: [https://www.patreon.com/CSM_MultiplayerMod](https://www.patreon.com/CSM_MultiplayerMod)
+Yes, you can donate on [our Patreon page](https://www.patreon.com/CSM_MultiplayerMod).
 
 ### It doesn't work/Failed to connect
 1. Did you enable the mod in the Content Manager?
