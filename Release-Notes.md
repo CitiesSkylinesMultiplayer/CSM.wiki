@@ -1,6 +1,7 @@
 ## Latest development version (GitHub)
-
---
+- Enable Support for Discoverable CSM Servers (Public Server List)
+- Fix connection issues with Cities: Skylines 1.21.2
+- Add configurable connection timeout setting
 
 ## 2603.307 ([Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1558438291) and [Github](https://github.com/CitiesSkylinesMultiplayer/CSM/releases/tag/v2603.307) Release)
 - Make UPnP optional for security
